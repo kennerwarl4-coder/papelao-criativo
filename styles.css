@@ -1362,7 +1362,7 @@ h3 {
   background-color: #3A2A1A;
   color: #FFF8EC;
   text-align: center;
-  padding: 36px 0 96px;
+  padding: 36px 0 42px;
   font-size: 14px;
 }
 
@@ -1395,69 +1395,6 @@ h3 {
   max-width: 600px;
   font-size: 12.5px;
   color: rgba(255, 248, 236, 0.85);
-}
-
-/* Barra fixa no celular */
-.sticky-bar {
-  position: fixed;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  z-index: 50;
-  background: #FFF8EC;
-  border-top: 2px solid #C99A5B;
-  box-shadow: 0 -6px 20px rgba(27, 37, 80, 0.16);
-  padding: 8px 12px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 10px;
-  transform: translateY(115%);
-  opacity: 0;
-  pointer-events: none;
-  transition: transform 0.25s ease, opacity 0.25s ease;
-}
-
-.sticky-bar.is-visible {
-  transform: translateY(0);
-  opacity: 1;
-  pointer-events: auto;
-}
-
-.sticky-price {
-  display: flex;
-  flex-direction: column;
-  line-height: 1.15;
-}
-
-.sticky-price strong {
-  font-family: 'Lilita One', Impact, sans-serif;
-  font-size: 22px;
-  color: #18A14A;
-}
-
-.sticky-price span {
-  font-size: 12px;
-  font-weight: 800;
-  color: #1B2550;
-}
-
-.cta-btn--compact {
-  width: auto;
-  min-height: 56px;
-  padding: 8px 12px;
-  gap: 6px;
-  border-width: 4px;
-  font-size: 22px;
-  margin: 0;
-  box-shadow:
-    0 0 0 2px #FFF3B0,
-    0 5px 0 #7E0D12,
-    0 8px 16px rgba(126, 13, 18, 0.28);
-}
-
-.cta-btn--compact::before {
-  inset: 4px;
 }
 
 /* Páginas legais */
@@ -1592,13 +1529,6 @@ h3 {
     padding: 96px 0;
   }
 
-  .site-footer {
-    padding-bottom: 42px;
-  }
-
-  .sticky-bar {
-    display: none;
-  }
 }
 
 /* Ajustes responsivos (celular) */
@@ -1666,15 +1596,6 @@ h3 {
   .giant-int {
     font-size: 84px;
   }
-
-  .cta-btn--compact {
-    font-size: 17px;
-    padding: 8px 10px;
-  }
-
-  .sticky-price strong {
-    font-size: 19px;
-  }
 }
 
 /* Preferência por movimento reduzido */
@@ -1689,7 +1610,6 @@ h3 {
     animation: none;
   }
 
-  .sticky-bar,
   .cta-btn {
     transition: none;
   }

@@ -386,66 +386,6 @@ const CONFIG = {
     });
   }
 
-  function setupStickyBar() {
-    const bar = document.getElementById("sticky-bar");
-    const heroCta = document.getElementById("hero-cta");
-    const offerEl = document.getElementById("oferta");
-    if (!bar || !heroCta || !offerEl || !("IntersectionObserver" in window)) return;
-
-    const stickyLink = bar.querySelector("[data-cta]");
-    let heroPassed = false;
-    let offerVisible = false;
-    let rafPending = false;
-
-    function renderBar() {
-      const show = heroPassed && !offerVisible;
-      bar.classList.toggle("is-visible", show);
-      bar.setAttribute("aria-hidden", show ? "false" : "true");
-      if (stickyLink) {
-        stickyLink.setAttribute("tabindex", show ? "0" : "-1");
-      }
-    }
-
-    function checkHeroPassed() {
-      heroPassed = heroCta.getBoundingClientRect().bottom < 0;
-      renderBar();
-    }
-
-    const heroObserver = new IntersectionObserver((entries) => {
-      entries.forEach((entry) => {
-        heroPassed = !entry.isIntersecting && entry.boundingClientRect.bottom < 0;
-        renderBar();
-      });
-    });
-
-    const offerObserver = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          offerVisible = entry.isIntersecting;
-          renderBar();
-        });
-      },
-      { threshold: 0.05 }
-    );
-
-    window.addEventListener(
-      "scroll",
-      () => {
-        if (rafPending) return;
-        rafPending = true;
-        requestAnimationFrame(() => {
-          rafPending = false;
-          checkHeroPassed();
-        });
-      },
-      { passive: true }
-    );
-
-    heroObserver.observe(heroCta);
-    offerObserver.observe(offerEl);
-    checkHeroPassed();
-  }
-
   populateTextsAndPrices();
   setupAnchor();
   setupAuthor();
@@ -456,5 +396,4 @@ const CONFIG = {
   setupCtaLinks(pixel.trackInitiateCheckout);
   setupLightbox();
   setupFaqAccordion();
-  setupStickyBar();
 })();
