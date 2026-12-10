@@ -15,13 +15,13 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="theme-color" content="#FFD21F">
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preload" as="image" href="assets/mockup-pack.webp" fetchpriority="high">
-  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@400;700;800&display=swap" onload="this.onload=null;this.rel='stylesheet'">
-  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@400;700;800&display=swap"></noscript>
+  <link rel="preload" as="font" type="font/woff2" href="assets/fonts/lilita-one-latin.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="assets/fonts/nunito-latin.woff2" crossorigin>
 
   <style>
+    @font-face{font-family:'Lilita One';font-style:normal;font-weight:400;font-display:swap;src:url(assets/fonts/lilita-one-latin.woff2) format('woff2')}
+    @font-face{font-family:'Nunito';font-style:normal;font-weight:200 1000;font-display:swap;src:url(assets/fonts/nunito-latin.woff2) format('woff2')}
     @font-face{font-family:'Lilita Fallback';src:local('Arial Black'),local('Impact'),local('Segoe UI Black');size-adjust:94%;ascent-override:96%;descent-override:22%;line-gap-override:0%}
     @font-face{font-family:'Nunito Fallback';src:local('Segoe UI'),local('Roboto'),local('Arial');size-adjust:101%;ascent-override:100%;descent-override:24%;line-gap-override:0%}
     *,*::before,*::after{box-sizing:border-box}
@@ -101,7 +101,7 @@
 
   <!-- 1. Barra do topo -->
   <div class="top-bar">
-    <p data-config="selo-topo"></p>
+    <p data-config="selo-topo">Pack digital · acesso imediato · pagamento único</p>
   </div>
 
   <!-- 2. Topo -->
@@ -115,7 +115,7 @@
 
       <p class="hero-price-row">
         <span class="hero-price-label">Apenas</span>
-        <strong class="hero-price-value" data-price="full"></strong>
+        <strong class="hero-price-value" data-price="full">R$&nbsp;9,90</strong>
       </p>
 
       <div class="hero-checks">
@@ -209,24 +209,24 @@
         <h2 class="section-title">Da caixa ao <span class="underline-wrap underline-wrap--green">brinquedo<svg class="underline-scribble" aria-hidden="true"><use href="#icon-scribble"/></svg></span></h2>
 
         <div class="snap-row before-after-row">
-          <button type="button" class="before-after-card" data-lightbox-src="assets/antes-depois-foguete.webp" data-lightbox-caption="Caixa de geladeira → Foguete">
+          <button type="button" class="before-after-card" data-lightbox-src="assets/antes-depois-foguete-1280.webp" data-lightbox-caption="Caixa de geladeira → Foguete">
             <span class="tape-corner tape-corner--tl" aria-hidden="true"></span>
             <span class="tape-corner tape-corner--tr" aria-hidden="true"></span>
-            <img src="assets/antes-depois-foguete.webp" alt="Antes e depois: caixa de geladeira vazia transformada em foguete de papelão" width="640" height="360" loading="lazy" decoding="async">
+            <img src="assets/antes-depois-foguete.webp" srcset="assets/antes-depois-foguete.webp 640w, assets/antes-depois-foguete-960.webp 960w" sizes="(min-width: 768px) 210px, 300px" alt="Antes e depois: caixa de geladeira vazia transformada em foguete de papelão" width="640" height="360" loading="lazy" decoding="async">
             <span class="before-after-label">Caixa de geladeira → Foguete</span>
           </button>
 
-          <button type="button" class="before-after-card" data-lightbox-src="assets/antes-depois-fogao.webp" data-lightbox-caption="Caixa de micro-ondas → Fogão com forno">
+          <button type="button" class="before-after-card" data-lightbox-src="assets/antes-depois-fogao-1280.webp" data-lightbox-caption="Caixa de micro-ondas → Fogão com forno">
             <span class="tape-corner tape-corner--tl" aria-hidden="true"></span>
             <span class="tape-corner tape-corner--tr" aria-hidden="true"></span>
-            <img src="assets/antes-depois-fogao.webp" alt="Antes e depois: caixa de micro-ondas vazia transformada em fogão com forno de papelão" width="640" height="360" loading="lazy" decoding="async">
+            <img src="assets/antes-depois-fogao.webp" srcset="assets/antes-depois-fogao.webp 640w, assets/antes-depois-fogao-960.webp 960w" sizes="(min-width: 768px) 210px, 300px" alt="Antes e depois: caixa de micro-ondas vazia transformada em fogão com forno de papelão" width="640" height="360" loading="lazy" decoding="async">
             <span class="before-after-label">Caixa de micro-ondas → Fogão com forno</span>
           </button>
 
-          <button type="button" class="before-after-card" data-lightbox-src="assets/antes-depois-castelo.webp" data-lightbox-caption="3 caixas de mudança → Castelo com torre">
+          <button type="button" class="before-after-card" data-lightbox-src="assets/antes-depois-castelo-1280.webp" data-lightbox-caption="3 caixas de mudança → Castelo com torre">
             <span class="tape-corner tape-corner--tl" aria-hidden="true"></span>
             <span class="tape-corner tape-corner--tr" aria-hidden="true"></span>
-            <img src="assets/antes-depois-castelo.webp" alt="Antes e depois: 3 caixas de mudança transformadas em castelo com torre de papelão" width="640" height="360" loading="lazy" decoding="async">
+            <img src="assets/antes-depois-castelo.webp" srcset="assets/antes-depois-castelo.webp 640w, assets/antes-depois-castelo-960.webp 960w" sizes="(min-width: 768px) 210px, 300px" alt="Antes e depois: 3 caixas de mudança transformadas em castelo com torre de papelão" width="640" height="360" loading="lazy" decoding="async">
             <span class="before-after-label">3 caixas de mudança → Castelo com torre</span>
           </button>
         </div>
@@ -391,7 +391,7 @@
           <div class="compare-cols">
             <div class="compare-col compare-col--pack">
               <span class="compare-kicker">O pack todo</span>
-              <strong data-price="full"></strong>
+              <strong data-price="full">R$&nbsp;9,90</strong>
             </div>
             <div class="compare-col compare-col--store">
               <span class="compare-kicker">Um brinquedo pequeno de loja</span>
@@ -482,7 +482,7 @@
         <figure class="page-preview">
           <span class="tape-corner tape-corner--tl" aria-hidden="true"></span>
           <span class="tape-corner tape-corner--br" aria-hidden="true"></span>
-          <img src="assets/pagina-exemplo.webp" alt="Página aberta do PDF do pack Papelão Gigante mostrando foto, medidas e passo a passo do foguete de papelão" width="600" height="800" loading="lazy" decoding="async">
+          <img src="assets/pagina-exemplo.webp" srcset="assets/pagina-exemplo.webp 600w, assets/pagina-exemplo-900.webp 900w" sizes="(min-width: 768px) 420px, calc(100vw - 56px)" alt="Página aberta do PDF do pack Papelão Gigante mostrando foto, medidas e passo a passo do foguete de papelão" width="600" height="800" loading="lazy" decoding="async">
         </figure>
 
         <p class="device-note">Abre no celular, no computador ou na impressora</p>
@@ -504,7 +504,7 @@
 
         <div class="bonus-list">
           <article class="bonus-card">
-            <img src="assets/bonus-1.webp" alt="Adesivos e painéis para imprimir do pack Papelão Gigante" width="360" height="270" loading="lazy" decoding="async">
+            <img src="assets/bonus-1-720.webp" srcset="assets/bonus-1-480.webp 480w, assets/bonus-1-720.webp 720w, assets/bonus-1-960.webp 960w" sizes="(min-width: 768px) 180px, calc(100vw - 64px)" alt="Adesivos e painéis para imprimir do pack Papelão Gigante" width="720" height="540" loading="lazy" decoding="async">
             <div class="bonus-body">
               <span class="bonus-pill">BÔNUS</span>
               <h3>Adesivos e painéis para imprimir</h3>
@@ -513,7 +513,7 @@
           </article>
 
           <article class="bonus-card">
-            <img src="assets/bonus-2.webp" alt="Feirinha de mentira com 40 comidinhas para imprimir e recortar" width="360" height="270" loading="lazy" decoding="async">
+            <img src="assets/bonus-2-720.webp" srcset="assets/bonus-2-480.webp 480w, assets/bonus-2-720.webp 720w, assets/bonus-2-960.webp 960w" sizes="(min-width: 768px) 180px, calc(100vw - 64px)" alt="Feirinha de mentira com 40 comidinhas para imprimir e recortar" width="720" height="540" loading="lazy" decoding="async">
             <div class="bonus-body">
               <span class="bonus-pill">BÔNUS</span>
               <h3>Feirinha de mentira</h3>
@@ -522,7 +522,7 @@
           </article>
 
           <article class="bonus-card">
-            <img src="assets/bonus-3.webp" alt="Guia Que caixa pedir do pack Papelão Gigante" width="360" height="270" loading="lazy" decoding="async">
+            <img src="assets/bonus-3-720.webp" srcset="assets/bonus-3-480.webp 480w, assets/bonus-3-720.webp 720w, assets/bonus-3-960.webp 960w" sizes="(min-width: 768px) 180px, calc(100vw - 64px)" alt="Guia Que caixa pedir do pack Papelão Gigante" width="720" height="540" loading="lazy" decoding="async">
             <div class="bonus-body">
               <span class="bonus-pill">BÔNUS</span>
               <h3>Guia "Que caixa pedir"</h3>
@@ -531,7 +531,7 @@
           </article>
 
           <article class="bonus-card">
-            <img src="assets/bonus-4.webp" alt="Calendário Desafio 30 dias de férias para geladeira" width="360" height="270" loading="lazy" decoding="async">
+            <img src="assets/bonus-4-720.webp" srcset="assets/bonus-4-480.webp 480w, assets/bonus-4-720.webp 720w, assets/bonus-4-960.webp 960w" sizes="(min-width: 768px) 180px, calc(100vw - 64px)" alt="Calendário Desafio 30 dias de férias para geladeira" width="720" height="540" loading="lazy" decoding="async">
             <div class="bonus-body">
               <span class="bonus-pill">BÔNUS</span>
               <h3>Desafio 30 dias de férias</h3>
@@ -540,7 +540,7 @@
           </article>
 
           <article class="bonus-card">
-            <img src="assets/bonus-5.webp" alt="Guia de segurança para adulto e criança" width="360" height="270" loading="lazy" decoding="async">
+            <img src="assets/bonus-5-720.webp" srcset="assets/bonus-5-480.webp 480w, assets/bonus-5-720.webp 720w, assets/bonus-5-960.webp 960w" sizes="(min-width: 768px) 180px, calc(100vw - 64px)" alt="Guia de segurança para adulto e criança" width="720" height="540" loading="lazy" decoding="async">
             <div class="bonus-body">
               <span class="bonus-pill">BÔNUS</span>
               <h3>Guia de segurança</h3>
@@ -778,7 +778,7 @@
     <section class="final-cta-section sunburst">
       <div class="container">
         <h2 class="section-title">Hoje à tarde, a caixa do mercado já pode ser um <span class="underline-wrap underline-wrap--red">foguete.<svg class="underline-scribble" aria-hidden="true"><use href="#icon-scribble"/></svg></span></h2>
-        <p class="final-cta-text">30 brinquedos gigantes, com moldes e passo a passo, por <strong data-price="full"></strong>.</p>
+        <p class="final-cta-text">30 brinquedos gigantes, com moldes e passo a passo, por <strong data-price="full">R$&nbsp;9,90</strong>.</p>
 
         <a role="button" class="cta-btn" data-cta href="#plano-basico">
           <svg width="28" height="28" aria-hidden="true" style="color:#FFFFFF;flex:0 0 28px"><use href="#icon-download"/></svg>
