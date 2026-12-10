@@ -1,8 +1,8 @@
 const CONFIG = {
   META_PIXEL_ID: "000000000000000",
   PLANOS: {
-    basico:   { NOME: "Plano Básico",   PRECO: 9.90,  CHECKOUT_URL: "https://pay.exemplo.com/SEU-LINK-BASICO" },
-    completo: { NOME: "Plano Completo", PRECO: 19.90, CHECKOUT_URL: "https://pay.exemplo.com/SEU-LINK-COMPLETO" }
+    basico:   { NOME: "Plano Básico",   PRECO: 9.90,  CHECKOUT_URL: "https://herogateway.com/c/MB3637AD/BQ5D5RJM" },
+    completo: { NOME: "Plano Completo", PRECO: 19.90, CHECKOUT_URL: "https://herogateway.com/c/59KNJWH4/7KVPY3G2" }
   },
   PRECO: 9.90,                       // preço exibido no resto da página (= plano básico)
   ANCORA: {
